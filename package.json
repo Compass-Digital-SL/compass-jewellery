@@ -1,0 +1,11 @@
+{
+  "name": "compass-jewellery",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bezelwright, a Compass Digital concept landing page for a jeweller",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "UNLICENSED"
+}
